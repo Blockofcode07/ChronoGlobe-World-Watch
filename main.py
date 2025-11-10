@@ -7,10 +7,9 @@ import time
 # Country time zone mapping
 timezones = {
     "India 🇮🇳": "Asia/Kolkata",
-    "Finland 🇫🇮": "Europe/Helsinki",
-    "Estonia 🇪🇪": "Europe/Tallinn",
-    "Latvia 🇱🇻": "Europe/Riga",
-    "Lithuania 🇱🇹": "Europe/Vilnius"
+    "Las Vegas": "America/Los_Angeles",
+    "Atlanta": "America/New_York",
+    "Mexico City": "America/Mexico_City"
 }
 
 
@@ -48,7 +47,7 @@ st.markdown("""
         }
     </style>
     <div class="title">🕒 Live World Clock</div>
-    <div class="subtitle">Get current date and time for India, Finland, Estonia, Latvia, and Lithuania</div>
+    <div class="subtitle">Get current date and time for India, Las Vegas, Atlanta, and Mexico City</div>
 """, unsafe_allow_html=True)
 
 
@@ -68,7 +67,7 @@ while True:
         # Footer
         st.markdown("""
             <div class="footer">
-                 Created by <strong>Aditya Jawanjal</strong> | Version <strong>0.1.0</strong>
+                 Created by <strong>Aditya Jawanjal</strong> | Version <strong>1.0.2</strong>
             </div>
         """, unsafe_allow_html=True)
     time.sleep(1)
